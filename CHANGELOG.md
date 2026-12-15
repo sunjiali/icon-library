@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1
+- React 组件库改名为 `inkline-icons`（原 @robinplaybooks/icons），站点与 README 同步。
+
 ## v1.0.0 — 2026-12-15
 - 首发 54 个原创 SVG 图标：界面 16 / 文件 8 / 媒体 8 / 通讯 9 / 商业 6 / 天气自然 7
 - 规范：24 网格、1.5 描边、透明挖空、currentColor、圆角端点

@@ -16,5 +16,5 @@
 - [ ] 站点：批量下载 ZIP（全量 SVG）与 sprite.svg 生成
 - [ ] 站点：颜色预览选择器 + 背景色对照（浅/深并排画廊）
 - [ ] 质检：16px 实际尺寸渲染对照检查（眯眼模式自动化截图）
-- [ ] React：按需子路径导出（@robinplaybooks/icons/Home）验证 tree-shaking
+- [ ] React：按需子路径导出（inkline-icons/Home）验证 tree-shaking
 - [ ] npm 发布（需 Robin 账号操作）后 README 换正式安装命令

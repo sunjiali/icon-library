@@ -17,11 +17,11 @@
 
 ## React 用法
 
-包名 `@robinplaybooks/icons`（已做到可发布状态，npm 发布待维护者账号操作）。
+包名 `inkline-icons`（已做到可发布状态，npm 发布待维护者账号操作）。
 发布前可从 GitHub 安装或直接复制站点上的组件源码。
 
 ```tsx
-import { Home, Search } from "@robinplaybooks/icons";
+import { Home, Search } from "inkline-icons";
 
 export function Toolbar() {
   return (

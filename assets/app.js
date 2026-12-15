@@ -41,7 +41,7 @@ grid.addEventListener("click", async e => {
   if (act === "svg") copy(svgCode(icon), `已复制 ${icon.name} SVG`);
   else if (act === "import") {
     const c = pascal(icon.name);
-    copy(`import { ${c} } from "@robinplaybooks/icons";\n\n<${c} size={24} strokeWidth={1.5} />`, `已复制 ${c} 用法`);
+    copy(`import { ${c} } from "inkline-icons";\n\n<${c} size={24} strokeWidth={1.5} />`, `已复制 ${c} 用法`);
   } else if (act === "source") {
     const src = await (await fetch(`react/src/${pascal(icon.name)}.tsx`)).text();
     copy(src, `已复制 ${pascal(icon.name)} 组件源码`);
