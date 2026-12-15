@@ -1,0 +1,10 @@
+# Changelog
+
+## v1.0.0 — 2026-12-15
+- 首发 54 个原创 SVG 图标：界面 16 / 文件 8 / 媒体 8 / 通讯 9 / 商业 6 / 天气自然 7
+- 规范：24 网格、1.5 描边、透明挖空、currentColor、圆角端点
+- 站点：搜索、分类筛选、尺寸/描边调节、浅深色切换、眯眼质检开关
+- 每卡三种复制：SVG 代码 / React import 用法 / 组件源码，另可下载单 SVG
+- React 组件库 `@robinplaybooks/icons`：54 组件由 icons.json 脚本生成，
+  forwardRef + TypeScript，ESM+CJS+types，零运行时依赖（npm 发布待维护者账号）
+- 零依赖 Python 质检 scripts/check.py：描边/白块/ID/React 一致性

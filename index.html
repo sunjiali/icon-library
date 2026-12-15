@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Icon Library — 原创 SVG 图标库</title>
+<meta name="description" content="原创手写路径 SVG 图标库：24 网格、1.5 描边、透明挖空、currentColor。提供 SVG 与 React 组件复制。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/home.svg">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Icon Library <span id="count" class="badge"></span></h1>
+    <p class="sub">原创 SVG 图标 · 24 网格 · 1.5 描边 · 透明挖空 · currentColor · 附 React 组件</p>
+    <div class="controls">
+      <input id="search" type="search" placeholder="搜索图标（中文 / English / 标签）" aria-label="搜索图标">
+      <div id="cats" class="cats"></div>
+    </div>
+    <div class="controls sliders">
+      <label>尺寸 <input id="size" type="range" min="16" max="64" value="28"> <span id="sizeVal">28px</span></label>
+      <label>描边 <input id="stroke" type="range" min="0.75" max="2.5" step="0.25" value="1.5"> <span id="strokeVal">1.5</span></label>
+      <button id="theme" type="button">深色模式</button>
+      <button id="squint" type="button" aria-pressed="false">眯眼质检</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>没有匹配的图标。</p>
+</main>
+<footer class="wrap">
+  <p>图标全部原创手写路径，MIT 许可。绘制规范借鉴
+  <a href="https://github.com/Jaksenc/icon-design">Icon Design skill</a>（MIT）的几何与质检方法。
+  React 用法：<code>import { Home } from "@robinplaybooks/icons"</code>，详见
+  <a href="https://github.com/sunjiali/icon-library">GitHub 仓库</a>。</p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

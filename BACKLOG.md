@@ -1,0 +1,20 @@
+# Backlog（每日迭代取用）
+
+每轮取顶条一项：加图标须走 icons.json → generate → check PASS → build → 更新 CHANGELOG → 推送上线验证。
+
+## 图标批次
+- [ ] v1.1 界面补齐：filter、sort、grid、list、more-horizontal、external-link、refresh、maximize（8 个）
+- [ ] v1.2 文件与编辑：file-text、image-plus、scissors、clipboard、printer、save、undo、redo（8 个）
+- [ ] v1.3 媒体补齐：headphones、skip-forward、repeat、shuffle、cast、airplay 式投屏（原创画法）（6 个）
+- [ ] v1.4 商业补齐：credit-card、receipt、percent、trending-down、briefcase、building（6 个）
+- [ ] v1.5 天气自然补齐：thermometer、droplet、wind、umbrella、flame、mountain（6 个）
+- [ ] v1.6 通讯补齐：at-sign、hash、rss、wifi、bluetooth 式符号（原创画法）、inbox（6 个）
+- [ ] v2.0 实心激活态变体（filled）：常用 20 个图标加 filled 版，注意光学重量平衡
+
+## 功能迭代
+- [ ] 站点：图标详情弹窗（大图预览 + 三种复制 + 标签）
+- [ ] 站点：批量下载 ZIP（全量 SVG）与 sprite.svg 生成
+- [ ] 站点：颜色预览选择器 + 背景色对照（浅/深并排画廊）
+- [ ] 质检：16px 实际尺寸渲染对照检查（眯眼模式自动化截图）
+- [ ] React：按需子路径导出（@robinplaybooks/icons/Home）验证 tree-shaking
+- [ ] npm 发布（需 Robin 账号操作）后 README 换正式安装命令

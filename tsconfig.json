@@ -1,0 +1,1 @@
+{"compilerOptions":{"declaration":true,"jsx":"react-jsx","module":"ESNext","moduleResolution":"bundler","outDir":"dist","rootDir":"react/src","skipLibCheck":true,"strict":true,"target":"ES2020"},"include":["react/src"]}

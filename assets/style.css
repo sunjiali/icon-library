@@ -1,0 +1,32 @@
+:root{--bg:#fafafa;--card:#fff;--text:#1a1a1a;--muted:#6b7280;--border:#e5e7eb;--accent:#2563eb;--icon-size:28px}
+[data-theme="dark"]{--bg:#111318;--card:#1b1e26;--text:#f3f4f6;--muted:#9ca3af;--border:#2c303c;--accent:#60a5fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:36px 0 8px}
+h1{margin:0;font-size:30px}
+.badge{font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 10px;vertical-align:middle}
+.sub{color:var(--muted);margin:8px 0 20px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+#search{flex:1 1 260px;padding:10px 14px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font-size:15px}
+.cats{display:flex;flex-wrap:wrap;gap:6px}
+.cats button,.controls>button{padding:7px 14px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);cursor:pointer;font-size:14px}
+.cats button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.controls>button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.sliders label{color:var(--muted);font-size:14px;display:flex;gap:8px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:16px 0 40px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 10px 12px;text-align:center;cursor:pointer;transition:border-color .15s}
+.card:hover{border-color:var(--accent)}
+.card .icon{display:flex;justify-content:center;min-height:64px;align-items:center}
+.card svg{width:var(--icon-size);height:var(--icon-size)}
+body.squint .card svg{filter:blur(2.2px)}
+.card .name{font-size:13px;margin-top:8px}
+.card .label{font-size:12px;color:var(--muted)}
+.card .actions{display:flex;justify-content:center;gap:4px;margin-top:10px;flex-wrap:wrap}
+.card .actions button{font-size:11px;padding:4px 8px;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--muted);cursor:pointer}
+.card .actions button:hover{color:var(--accent);border-color:var(--accent)}
+.empty{color:var(--muted);text-align:center;padding:40px 0}
+footer{color:var(--muted);font-size:13px;padding-bottom:36px;line-height:1.7}
+footer a{color:var(--accent)}
+#toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s}
+#toast.show{opacity:1;transform:translateX(-50%)}

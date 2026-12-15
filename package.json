@@ -1,0 +1,35 @@
+{
+  "description": "Original hand-drawn SVG icon set with React components. 24 grid, 1.5 stroke, currentColor.",
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "icons",
+    "icons.json"
+  ],
+  "license": "MIT",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "name": "@robinplaybooks/icons",
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "scripts": {
+    "build": "sh scripts/build.sh",
+    "check": "python3 scripts/check.py",
+    "generate": "python3 scripts/generate.py"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "1.0.0"
+}
