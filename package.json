@@ -31,5 +31,17 @@
   "sideEffects": false,
   "type": "module",
   "types": "./dist/index.d.ts",
-  "version": "1.0.1"
+  "version": "1.1.0",
+  "homepage": "https://sunjiali.github.io/icon-library/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunjiali/icon-library.git"
+  },
+  "author": "Robin Sun",
+  "keywords": [
+    "icons",
+    "svg",
+    "react",
+    "inkline"
+  ]
 }

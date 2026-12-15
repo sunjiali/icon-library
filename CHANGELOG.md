@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.0 — 2026-12-15
+- 界面补齐 8 个图标：filter、sort、grid、list、more-horizontal、external-link、refresh、maximize；总数 54 → 62（界面 16 → 24）
+- React 组件同步生成至 62 个（Filter / Sort / Grid / List / MoreHorizontal / ExternalLink / Refresh / Maximize）
+- package.json 补 homepage / repository / author / keywords 元信息
+
 ## 1.0.1
 - React 组件库改名为 `inkline-icons`（原 @robinplaybooks/icons），站点与 README 同步。
 
