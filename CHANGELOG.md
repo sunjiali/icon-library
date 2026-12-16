@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.0 — 2026-12-16
+- 文件与编辑补齐 8 个图标：file-text、image-plus、scissors、clipboard、printer、save、undo、redo；总数 62 → 70（文件 8 → 16）
+- React 组件同步生成至 70 个（FileText / ImagePlus / Scissors / Clipboard / Printer / Save / Undo / Redo）
+- package-lock.json 版本字段与 package.json 同步至 1.2.0（此前滞留在 1.0.0）
+
 ## v1.1.0 — 2026-12-15
 - 界面补齐 8 个图标：filter、sort、grid、list、more-horizontal、external-link、refresh、maximize；总数 54 → 62（界面 16 → 24）
 - React 组件同步生成至 62 个（Filter / Sort / Grid / List / MoreHorizontal / ExternalLink / Refresh / Maximize）

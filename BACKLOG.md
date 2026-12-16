@@ -4,12 +4,13 @@
 
 ## 图标批次
 - [x] v1.1 界面补齐：filter、sort、grid、list、more-horizontal、external-link、refresh、maximize（8 个）
-- [ ] v1.2 文件与编辑：file-text、image-plus、scissors、clipboard、printer、save、undo、redo（8 个）
+- [x] v1.2 文件与编辑：file-text、image-plus、scissors、clipboard、printer、save、undo、redo（8 个）
 - [ ] v1.3 媒体补齐：headphones、skip-forward、repeat、shuffle、cast、airplay 式投屏（原创画法）（6 个）
 - [ ] v1.4 商业补齐：credit-card、receipt、percent、trending-down、briefcase、building（6 个）
 - [ ] v1.5 天气自然补齐：thermometer、droplet、wind、umbrella、flame、mountain（6 个）
 - [ ] v1.6 通讯补齐：at-sign、hash、rss、wifi、bluetooth 式符号（原创画法）、inbox（6 个）
 - [ ] v1.7 导航补齐：chevron-up、chevron-left、chevron-right、arrow-left、arrow-up、arrow-down（6 个）
+- [ ] v1.8 状态反馈补齐：info、alert-triangle、help-circle、loader、ban、thumbs-up（6 个）
 - [ ] v2.0 实心激活态变体（filled）：常用 20 个图标加 filled 版，注意光学重量平衡
 
 ## 功能迭代
