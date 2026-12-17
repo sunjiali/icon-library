@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.0 — 2026-12-17
+- 媒体补齐 6 个图标：headphones、skip-forward、repeat、shuffle、cast、mirror-screen（投屏两款为原创画法）；总数 70 → 76（媒体 8 → 14）
+- React 组件同步生成至 76 个（Headphones / SkipForward / Repeat / Shuffle / Cast / MirrorScreen）
+
 ## v1.2.0 — 2026-12-16
 - 文件与编辑补齐 8 个图标：file-text、image-plus、scissors、clipboard、printer、save、undo、redo；总数 62 → 70（文件 8 → 16）
 - React 组件同步生成至 70 个（FileText / ImagePlus / Scissors / Clipboard / Printer / Save / Undo / Redo）
