@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4.0 — 2026-12-18
+- 商业补齐 6 个图标：credit-card、receipt、percent、trending-down、briefcase、building（全部原创手写路径）；总数 76 → 82（商业 6 → 12）
+- React 组件同步生成至 82 个（CreditCard / Receipt / Percent / TrendingDown / Briefcase / Building）
+
 ## v1.3.0 — 2026-12-17
 - 媒体补齐 6 个图标：headphones、skip-forward、repeat、shuffle、cast、mirror-screen（投屏两款为原创画法）；总数 70 → 76（媒体 8 → 14）
 - React 组件同步生成至 76 个（Headphones / SkipForward / Repeat / Shuffle / Cast / MirrorScreen）
