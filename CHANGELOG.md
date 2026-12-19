@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5.0 — 2026-12-19
+- 天气自然补齐 6 个图标：thermometer、droplet、wind、umbrella、flame、mountain（全部原创手写路径）；总数 82 → 88（天气自然 7 → 13）
+- React 组件同步生成至 88 个（Thermometer / Droplet / Wind / Umbrella / Flame / Mountain）
+
 ## v1.4.0 — 2026-12-18
 - 商业补齐 6 个图标：credit-card、receipt、percent、trending-down、briefcase、building（全部原创手写路径）；总数 76 → 82（商业 6 → 12）
 - React 组件同步生成至 82 个（CreditCard / Receipt / Percent / TrendingDown / Briefcase / Building）

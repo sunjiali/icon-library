@@ -7,13 +7,14 @@
 - [x] v1.2 文件与编辑：file-text、image-plus、scissors、clipboard、printer、save、undo、redo（8 个）
 - [x] v1.3 媒体补齐：headphones、skip-forward、repeat、shuffle、cast、airplay 式投屏（原创画法）（6 个）
 - [x] v1.4 商业补齐：credit-card、receipt、percent、trending-down、briefcase、building（6 个）
-- [ ] v1.5 天气自然补齐：thermometer、droplet、wind、umbrella、flame、mountain（6 个）
+- [x] v1.5 天气自然补齐：thermometer、droplet、wind、umbrella、flame、mountain（6 个）
 - [ ] v1.6 通讯补齐：at-sign、hash、rss、wifi、bluetooth 式符号（原创画法）、inbox（6 个）
 - [ ] v1.7 导航补齐：chevron-up、chevron-left、chevron-right、arrow-left、arrow-up、arrow-down（6 个）
 - [ ] v1.8 状态反馈补齐：info、alert-triangle、help-circle、loader、ban、thumbs-up（6 个）
 - [ ] v1.9 生活补齐：coffee、gift、key、map、compass、flag（6 个）
 - [ ] v2.0 实心激活态变体（filled）：常用 20 个图标加 filled 版，注意光学重量平衡
 - [ ] v2.1 数据补齐：pie-chart、bar-chart、database、server、cpu、hard-drive（6 个）
+- [ ] v2.2 天气二期：cloud-sun、cloud-moon、cloud-snow、cloud-lightning、sunrise、sunset（6 个）
 
 ## 功能迭代
 - [ ] 站点：图标详情弹窗（大图预览 + 三种复制 + 标签）
