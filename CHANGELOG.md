@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.6.0 — 2026-12-20
+- 通讯补齐 6 个图标：at-sign、hash、rss、wifi、bluetooth、inbox（全部原创手写路径，蓝牙为原创坐标画法）；总数 88 → 94（通讯 9 → 15）
+- React 组件同步生成至 94 个（AtSign / Hash / Rss / Wifi / Bluetooth / Inbox）
+
 ## v1.5.0 — 2026-12-19
 - 天气自然补齐 6 个图标：thermometer、droplet、wind、umbrella、flame、mountain（全部原创手写路径）；总数 82 → 88（天气自然 7 → 13）
 - React 组件同步生成至 88 个（Thermometer / Droplet / Wind / Umbrella / Flame / Mountain）
