@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.0 — 2026-12-22
+- 状态反馈补齐 6 个图标：info、alert-triangle、help-circle、loader、ban、thumbs-up（全部原创手写路径）；总数 100 → 106（界面 30 → 36）
+- React 组件同步生成至 106 个（Info / AlertTriangle / HelpCircle / Loader / Ban / ThumbsUp）
+
 ## v1.7.0 — 2026-12-21
 - 导航补齐 6 个图标：chevron-up、chevron-left、chevron-right、arrow-left、arrow-up、arrow-down（与既有 chevron-down / arrow-right 同几何镜像手写）；总数 94 → 100（界面 24 → 30）
 - React 组件同步生成至 100 个（ChevronUp / ChevronLeft / ChevronRight / ArrowLeft / ArrowUp / ArrowDown）
