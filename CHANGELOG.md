@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9.0 — 2026-12-23
+- 生活补齐 6 个图标：coffee、gift、key、map、compass、flag（全部原创手写路径）；总数 106 → 112，新增「生活」分类（6 个）
+- React 组件同步生成至 112 个（Coffee / Gift / Key / Map / Compass / Flag）
+
 ## v1.8.0 — 2026-12-22
 - 状态反馈补齐 6 个图标：info、alert-triangle、help-circle、loader、ban、thumbs-up（全部原创手写路径）；总数 100 → 106（界面 30 → 36）
 - React 组件同步生成至 106 个（Info / AlertTriangle / HelpCircle / Loader / Ban / ThumbsUp）
