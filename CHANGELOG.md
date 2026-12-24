@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.0.0 — 2026-12-24
+- 实心激活态变体（filled）：常用 20 个图标加实心版——home / search / user / bell / heart /
+  star / bookmark / folder / play / camera / image / music / mail / message / calendar /
+  clock / cart / shield / map-pin / moon（全部原创手写剪影 + evenodd 透明挖空）；
+  总数 112 → 132，新增「实心」分类（20 个）
+- 管线支持 `variant: "filled"`：generate 生成 `fill="currentColor"` SVG 与 React 组件
+  （`color` prop 控制填充色）、check 增加变体命名/基图标/根属性校验、站点渲染与复制适配
+- React 组件同步生成至 132 个（HomeFilled / SearchFilled / … / MoonFilled）
+- package-lock.json 包名与 package.json 对齐为 inkline-icons（此前滞留在旧名）
+
 ## v1.9.0 — 2026-12-23
 - 生活补齐 6 个图标：coffee、gift、key、map、compass、flag（全部原创手写路径）；总数 106 → 112，新增「生活」分类（6 个）
 - React 组件同步生成至 112 个（Coffee / Gift / Key / Map / Compass / Flag）

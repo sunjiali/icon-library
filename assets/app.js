@@ -1,8 +1,13 @@
 const state = { icons: [], cat: "all", q: "", size: 28, stroke: 1.5 };
 const grid = document.getElementById("grid");
 const pascal = n => n.split("-").map(p => p[0].toUpperCase() + p.slice(1)).join("");
-const svgCode = (icon, size = 24, stroke = 1.5) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round">${icon.body}</svg>`;
+const svgCode = (icon, size = 24, stroke = 1.5) => {
+  const filled = icon.variant === "filled";
+  const paint = filled
+    ? `fill="currentColor" stroke="none"`
+    : `fill="none" stroke="currentColor" stroke-width="${stroke}"`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" ${paint} stroke-linecap="round" stroke-linejoin="round">${icon.body}</svg>`;
+};
 
 function toast(msg) {
   const t = document.getElementById("toast");
@@ -41,7 +46,8 @@ grid.addEventListener("click", async e => {
   if (act === "svg") copy(svgCode(icon), `已复制 ${icon.name} SVG`);
   else if (act === "import") {
     const c = pascal(icon.name);
-    copy(`import { ${c} } from "inkline-icons";\n\n<${c} size={24} strokeWidth={1.5} />`, `已复制 ${c} 用法`);
+    const props = icon.variant === "filled" ? "size={24}" : "size={24} strokeWidth={1.5}";
+    copy(`import { ${c} } from "inkline-icons";\n\n<${c} ${props} />`, `已复制 ${c} 用法`);
   } else if (act === "source") {
     const src = await (await fetch(`react/src/${pascal(icon.name)}.tsx`)).text();
     copy(src, `已复制 ${pascal(icon.name)} 组件源码`);

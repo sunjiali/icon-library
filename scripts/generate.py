@@ -9,9 +9,11 @@ spec = data["spec"]
 def pascal(name):
     return "".join(p.capitalize() for p in name.split("-"))
 
-def svg_doc(body):
+def svg_doc(body, filled=False):
+    # Filled (active-state) variants: solid currentColor silhouette, no stroke.
+    fill, stroke = ("currentColor", "none") if filled else (spec["fill"], spec["stroke"])
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" '
-            f'viewBox="{spec["viewBox"]}" fill="{spec["fill"]}" stroke="{spec["stroke"]}" '
+            f'viewBox="{spec["viewBox"]}" fill="{fill}" stroke="{stroke}" '
             f'stroke-width="{spec["strokeWidth"]}" stroke-linecap="{spec["strokeLinecap"]}" '
             f'stroke-linejoin="{spec["strokeLinejoin"]}">{body}</svg>\n')
 
@@ -33,8 +35,10 @@ for d in (icons_dir, react_dir):
 exports = []
 for icon in data["icons"]:
     name, body = icon["name"], icon["body"]
+    filled = icon.get("variant") == "filled"
     comp = pascal(name)
-    open(os.path.join(icons_dir, f"{name}.svg"), "w", encoding="utf-8").write(svg_doc(body))
+    open(os.path.join(icons_dir, f"{name}.svg"), "w", encoding="utf-8").write(svg_doc(body, filled))
+    fill_attr, stroke_attr = ("{color}", '"none"') if filled else ('"none"', "{color}")
     tsx = f'''import {{ forwardRef }} from "react";
 import type {{ IconProps }} from "./types.js";
 
@@ -50,8 +54,8 @@ export const {comp} = forwardRef<SVGSVGElement, IconProps>(function {comp}(
       width={{size}}
       height={{size}}
       viewBox="0 0 24 24"
-      fill="none"
-      stroke={{color}}
+      fill={fill_attr}
+      stroke={stroke_attr}
       strokeWidth={{strokeWidth}}
       strokeLinecap="round"
       strokeLinejoin="round"
@@ -74,7 +78,7 @@ export interface IconProps extends Omit<SVGProps<SVGSVGElement>, "color"> {
   size?: number | string;
   /** Stroke width on the 24 grid. Default 1.5. */
   strokeWidth?: number | string;
-  /** Stroke color. Default "currentColor". */
+  /** Stroke color (fill color for filled variants). Default "currentColor". */
   color?: string;
   className?: string;
 }

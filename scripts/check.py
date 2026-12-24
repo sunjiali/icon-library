@@ -15,6 +15,11 @@ cats = {c["id"] for c in data["categories"]}
 
 for icon in data["icons"]:
     name, body = icon["name"], icon["body"]
+    filled = icon.get("variant") == "filled"
+    if filled != name.endswith("-filled"):
+        errors.append(f"{name}: variant/name mismatch (filled variants must be named *-filled)")
+    if filled and name[:-len("-filled")] not in names:
+        errors.append(f"{name}: filled variant without base icon {name[:-len('-filled')]}")
     if icon["category"] not in cats:
         errors.append(f"{name}: unknown category {icon['category']}")
     # white-block risk: any hard-coded light fill / background rect
@@ -46,8 +51,9 @@ for icon in data["icons"]:
         errors.append(f"{name}: viewBox {root.get('viewBox')}")
     if root.get("stroke-width") != str(data["spec"]["strokeWidth"]):
         errors.append(f"{name}: root stroke-width {root.get('stroke-width')}")
-    if root.get("fill") != "none" or root.get("stroke") != "currentColor":
-        errors.append(f"{name}: root fill/stroke not none/currentColor")
+    want_fill, want_stroke = ("currentColor", "none") if filled else ("none", "currentColor")
+    if root.get("fill") != want_fill or root.get("stroke") != want_stroke:
+        errors.append(f"{name}: root fill/stroke not {want_fill}/{want_stroke}")
     # rough bounds: all coordinate numbers within [-1, 25]
     nums = [float(x) for x in re.findall(r'-?\d+\.?\d*', re.sub(r'<[^>]+>', ' ', body))]
     if nums and (min(nums) < -1 or max(nums) > 25):

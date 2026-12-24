@@ -5,7 +5,7 @@ export interface IconProps extends Omit<SVGProps<SVGSVGElement>, "color"> {
   size?: number | string;
   /** Stroke width on the 24 grid. Default 1.5. */
   strokeWidth?: number | string;
-  /** Stroke color. Default "currentColor". */
+  /** Stroke color (fill color for filled variants). Default "currentColor". */
   color?: string;
   className?: string;
 }

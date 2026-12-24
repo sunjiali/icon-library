@@ -2,7 +2,8 @@
 
 原创 SVG 图标库 + React 组件库。站点：https://sunjiali.github.io/icon-library/
 
-112 个图标（v1.9.0），全部原创手写路径，不搬运任何现有图标库的路径数据。
+132 个图标（v2.0.0），全部原创手写路径，不搬运任何现有图标库的路径数据。
+其中 112 个描边版 + 20 个实心激活态变体（`*-filled`，与描边版配对用于选中态）。
 
 ## 绘制规范
 
@@ -11,6 +12,8 @@
 - 24×24 viewBox，描边 1.5（16px 小尺寸场景等效更细的克制描边）
 - `fill="none"` + `stroke="currentColor"`，圆角端点与连接（round cap/join）
 - 内部挖空保持透明，杜绝深色模式白块；不写死颜色、不带 inline id
+- 实心变体（`variant: "filled"`）：`fill="currentColor"` 剪影 + evenodd 透明挖空，
+  外轮廓与描边版外缘对齐，选中/未选中切换不跳动；`color` prop 控制填充色
 - 0°/45°/90° 克制几何，光学重心居中，实心小圆点用 `fill="currentColor"`
 - 上线前跑零依赖质检 `scripts/check.py`：描边一致性、白块、ID 冲突、React 组件数一致性
 - 站点带眯眼模糊开关，检查小尺寸下光学重量是否均匀
@@ -21,12 +24,12 @@
 发布前可从 GitHub 安装或直接复制站点上的组件源码。
 
 ```tsx
-import { Home, Search } from "inkline-icons";
+import { Home, HomeFilled, Search } from "inkline-icons";
 
-export function Toolbar() {
+export function Toolbar({ active }: { active: boolean }) {
   return (
     <nav>
-      <Home size={24} strokeWidth={1.5} />
+      {active ? <HomeFilled size={24} /> : <Home size={24} strokeWidth={1.5} />}
       <Search size={20} color="#2563eb" className="icon" />
     </nav>
   );
