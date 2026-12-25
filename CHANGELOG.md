@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.1.0 — 2026-12-25
+- 数据补齐 6 个图标：pie-chart、bar-chart、database、server、cpu、hard-drive（全部原创手写路径）；总数 132 → 138，新增「数据」分类（6 个）
+- React 组件同步生成至 138 个（PieChart / BarChart / Database / Server / Cpu / HardDrive）
+
 ## v2.0.0 — 2026-12-24
 - 实心激活态变体（filled）：常用 20 个图标加实心版——home / search / user / bell / heart /
   star / bookmark / folder / play / camera / image / music / mail / message / calendar /
