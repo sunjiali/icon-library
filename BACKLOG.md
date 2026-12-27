@@ -15,7 +15,7 @@
 - [x] v2.0 实心激活态变体（filled）：常用 20 个图标加 filled 版，注意光学重量平衡
 - [x] v2.1 数据补齐：pie-chart、bar-chart、database、server、cpu、hard-drive（6 个）
 - [x] v2.2 天气二期：cloud-sun、cloud-moon、cloud-snow、cloud-lightning、sunrise、sunset（6 个）
-- [ ] v2.3 工具补齐：wrench、hammer、ruler、magnet、battery、lightbulb（6 个）
+- [x] v2.3 工具补齐：wrench、hammer、ruler、magnet、battery、lightbulb（6 个）
 - [ ] v2.4 形状补齐：circle、square、triangle、diamond、hexagon、octagon（6 个）
 - [ ] v2.5 人物补齐：users、user-plus、user-check、smile、frown、meh（6 个）
 - [ ] v2.6 生活二期：shopping-bag、ticket、utensils、bed、car、bike（6 个）
@@ -24,6 +24,7 @@
 - [ ] v2.9 文件二期：file-plus、folder-plus、file-check、folder-open、paperclip、qr-code（6 个）
 - [ ] v2.10 媒体二期：skip-back、volume-x、mic-off、video-off、radio、podcast（6 个）
 - [ ] v2.11 界面二期：eye-off、lock-open、sliders、toggle、layout、sidebar（6 个）
+- [ ] v2.12 工具二期：screwdriver、palette、paintbrush、eraser、stapler、tape（6 个）
 
 ## 功能迭代
 - [ ] 站点：图标详情弹窗（大图预览 + 三种复制 + 标签）

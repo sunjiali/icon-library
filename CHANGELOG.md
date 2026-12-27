@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.3.0 — 2026-12-27
+- 工具补齐 6 个图标：wrench、hammer、ruler、magnet、battery、lightbulb（全部原创手写路径；wrench 开口颚朝右上、battery 电量条为实心填充、lightbulb 带灯丝折线）；总数 144 → 150，新增「工具」分类（6 个）
+- React 组件同步生成至 150 个（Wrench / Hammer / Ruler / Magnet / Battery / Lightbulb）
+
 ## v2.2.0 — 2026-12-26
 - 天气二期 6 个图标：cloud-sun、cloud-moon、cloud-snow、cloud-lightning、sunrise、sunset（全部原创手写路径；cloud-snow 雪点用实心小圆点、sunrise/sunset 以箭头方向区分）；总数 138 → 144（天气自然 13 → 19）
 - React 组件同步生成至 144 个（CloudSun / CloudMoon / CloudSnow / CloudLightning / Sunrise / Sunset）
