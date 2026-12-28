@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.4.0 — 2026-12-28
+- 形状补齐 6 个图标：circle、square、triangle、diamond、hexagon、octagon（全部原创手写路径；统一约 17 单位光学尺寸、圆角连接，square 带 rx=2 圆角、hexagon 为尖顶朝向、octagon 为平顶朝向）；总数 150 → 156，新增「形状」分类（6 个）
+- React 组件同步生成至 156 个（Circle / Square / Triangle / Diamond / Hexagon / Octagon）
+
 ## v2.3.0 — 2026-12-27
 - 工具补齐 6 个图标：wrench、hammer、ruler、magnet、battery、lightbulb（全部原创手写路径；wrench 开口颚朝右上、battery 电量条为实心填充、lightbulb 带灯丝折线）；总数 144 → 150，新增「工具」分类（6 个）
 - React 组件同步生成至 150 个（Wrench / Hammer / Ruler / Magnet / Battery / Lightbulb）
