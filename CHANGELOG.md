@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.5.0 — 2026-12-29
+- 人物补齐 6 个图标：users、user-plus、user-check、smile、frown、meh（全部原创手写路径；users 第二人以半圆头弧+肩弧暗示在后、user-plus/user-check 与既有 user 同几何左移加角标、三张表情脸共用 r=8.6 脸框与实心圆点眼、嘴型弧线区分）；总数 156 → 162，新增「人物」分类（6 个）
+- React 组件同步生成至 162 个（Users / UserPlus / UserCheck / Smile / Frown / Meh）
+
 ## v2.4.0 — 2026-12-28
 - 形状补齐 6 个图标：circle、square、triangle、diamond、hexagon、octagon（全部原创手写路径；统一约 17 单位光学尺寸、圆角连接，square 带 rx=2 圆角、hexagon 为尖顶朝向、octagon 为平顶朝向）；总数 150 → 156，新增「形状」分类（6 个）
 - React 组件同步生成至 156 个（Circle / Square / Triangle / Diamond / Hexagon / Octagon）

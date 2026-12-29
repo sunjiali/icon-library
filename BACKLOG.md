@@ -17,7 +17,7 @@
 - [x] v2.2 天气二期：cloud-sun、cloud-moon、cloud-snow、cloud-lightning、sunrise、sunset（6 个）
 - [x] v2.3 工具补齐：wrench、hammer、ruler、magnet、battery、lightbulb（6 个）
 - [x] v2.4 形状补齐：circle、square、triangle、diamond、hexagon、octagon（6 个）
-- [ ] v2.5 人物补齐：users、user-plus、user-check、smile、frown、meh（6 个）
+- [x] v2.5 人物补齐：users、user-plus、user-check、smile、frown、meh（6 个）
 - [ ] v2.6 生活二期：shopping-bag、ticket、utensils、bed、car、bike（6 个）
 - [ ] v2.7 实心二期：settings、file、tag、wallet、lock、sun、cloud、zap、phone、send 等再补 12 个 filled
 - [ ] v2.8 方向与排版补齐：move、expand、align-left、align-center、align-right、columns（6 个）
@@ -27,6 +27,7 @@
 - [ ] v2.12 工具二期：screwdriver、palette、paintbrush、eraser、stapler、tape（6 个）
 - [ ] v2.13 自然二期：flower、tree、rainbow、wave、fish、bird（6 个）
 - [ ] v2.14 设备补齐：keyboard、mouse、monitor、smartphone、tablet、watch（6 个）
+- [ ] v2.15 交通补齐：train、plane、ship、truck、bus、rocket（6 个）
 
 ## 功能迭代
 - [ ] 站点：图标详情弹窗（大图预览 + 三种复制 + 标签）
