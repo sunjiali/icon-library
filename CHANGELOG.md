@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.6.0 — 2026-12-30
+- 生活二期 6 个图标：shopping-bag、ticket、utensils、bed、car、bike（全部原创手写路径；ticket 两侧半圆缺口+虚线齿孔、utensils 三齿叉与弧刃刀并排、bed 侧视高床头+枕头+被面隆起、bike 菱形车架+座垫与弯把）；总数 162 → 168（生活 6 → 12）
+- React 组件同步生成至 168 个（ShoppingBag / Ticket / Utensils / Bed / Car / Bike）
+
 ## v2.5.0 — 2026-12-29
 - 人物补齐 6 个图标：users、user-plus、user-check、smile、frown、meh（全部原创手写路径；users 第二人以半圆头弧+肩弧暗示在后、user-plus/user-check 与既有 user 同几何左移加角标、三张表情脸共用 r=8.6 脸框与实心圆点眼、嘴型弧线区分）；总数 156 → 162，新增「人物」分类（6 个）
 - React 组件同步生成至 162 个（Users / UserPlus / UserCheck / Smile / Frown / Meh）
