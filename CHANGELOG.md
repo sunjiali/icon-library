@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.7.0 — 2026-12-31
+- 实心二期 12 个 filled 变体：settings、file、tag、wallet、lock、sun、cloud、zap、phone、send、credit-card、gift（全部原创手写剪影 + evenodd 透明挖空；settings 八齿齿轮+中心圆孔、sun 实心圆盘+八道矩形光线、file 折角与两行文字挖空、send 纸飞机折痕挖空、gift 蝴蝶结实心花瓣+丝带挖空）；总数 168 → 180（实心 20 → 32）
+- React 组件同步生成至 180 个（SettingsFilled / FileFilled / TagFilled / WalletFilled / LockFilled / SunFilled / CloudFilled / ZapFilled / PhoneFilled / SendFilled / CreditCardFilled / GiftFilled）
+
 ## v2.6.0 — 2026-12-30
 - 生活二期 6 个图标：shopping-bag、ticket、utensils、bed、car、bike（全部原创手写路径；ticket 两侧半圆缺口+虚线齿孔、utensils 三齿叉与弧刃刀并排、bed 侧视高床头+枕头+被面隆起、bike 菱形车架+座垫与弯把）；总数 162 → 168（生活 6 → 12）
 - React 组件同步生成至 168 个（ShoppingBag / Ticket / Utensils / Bed / Car / Bike）
