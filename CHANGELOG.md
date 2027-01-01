@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.0 — 2027-01-01
+- 方向与排版补齐 6 个图标：move、expand、align-left、align-center、align-right、columns（全部原创手写路径；move 四向箭头共用十字轴、expand 对角双箭头与 maximize 四角框区分、三款对齐共用四行行距以短行位置区分、columns 三栏等宽圆角竖框与 grid 宫格区分）；总数 180 → 186（界面 36 → 42）
+- React 组件同步生成至 186 个（Move / Expand / AlignLeft / AlignCenter / AlignRight / Columns）
+
 ## v2.7.0 — 2026-12-31
 - 实心二期 12 个 filled 变体：settings、file、tag、wallet、lock、sun、cloud、zap、phone、send、credit-card、gift（全部原创手写剪影 + evenodd 透明挖空；settings 八齿齿轮+中心圆孔、sun 实心圆盘+八道矩形光线、file 折角与两行文字挖空、send 纸飞机折痕挖空、gift 蝴蝶结实心花瓣+丝带挖空）；总数 168 → 180（实心 20 → 32）
 - React 组件同步生成至 180 个（SettingsFilled / FileFilled / TagFilled / WalletFilled / LockFilled / SunFilled / CloudFilled / ZapFilled / PhoneFilled / SendFilled / CreditCardFilled / GiftFilled）
